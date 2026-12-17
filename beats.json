@@ -1,0 +1,191 @@
+{
+  "project": "100 Days Beats",
+  "genre": "Classical Hip-Hop",
+  "producer_credit": "Cjack.Producer",
+  "licence": "Free for profit, no credit needed, no tag; do not resell/re-upload the beat itself or register it in Content ID",
+  "download": "https://jhallu.com/free-beats/",
+  "beats": [
+    {
+      "number": 1,
+      "name": "MUSAHARNA",
+      "bpm": 77,
+      "key": "A Minor",
+      "style": "Boom Bap"
+    },
+    {
+      "number": 2,
+      "name": "JALDEVI",
+      "bpm": 115,
+      "key": "C Minor",
+      "style": "Dark Trap"
+    },
+    {
+      "number": 3,
+      "name": "CHITWAN",
+      "bpm": 130,
+      "key": "C Minor",
+      "style": "Dark Trap"
+    },
+    {
+      "number": 4,
+      "name": "NARAYANI",
+      "bpm": 112,
+      "key": "D Major",
+      "style": "Melodic Trap"
+    },
+    {
+      "number": 5,
+      "name": "LAXMI",
+      "bpm": 88,
+      "key": "G Major",
+      "style": "Soulful Boom Bap"
+    },
+    {
+      "number": 6,
+      "name": "BALKUMARI",
+      "bpm": 134,
+      "key": "C Minor",
+      "style": "Dark Trap"
+    },
+    {
+      "number": 7,
+      "name": "FOUNDATION",
+      "bpm": 99,
+      "key": "A Minor",
+      "style": "Boom Bap"
+    },
+    {
+      "number": 8,
+      "name": "BIRENDRA",
+      "bpm": 140,
+      "key": "D Minor",
+      "style": "Dark Trap"
+    },
+    {
+      "number": 9,
+      "name": "RR",
+      "bpm": 94,
+      "key": "G Major",
+      "style": "Hip Hop"
+    },
+    {
+      "number": 10,
+      "name": "NEPHOP",
+      "bpm": 92,
+      "key": "D Minor",
+      "style": "Hip Hop"
+    },
+    {
+      "number": 11,
+      "name": "MOUNT",
+      "bpm": 142,
+      "key": "F# Minor",
+      "style": "Drill"
+    },
+    {
+      "number": 12,
+      "name": "GANG",
+      "bpm": 145,
+      "key": "F Minor",
+      "style": "Drill"
+    },
+    {
+      "number": 13,
+      "name": "CULTURE",
+      "bpm": 144,
+      "key": "C Major",
+      "style": "Drill"
+    },
+    {
+      "number": 14,
+      "name": "RED ROCK",
+      "bpm": 160,
+      "key": "B Minor",
+      "style": null
+    },
+    {
+      "number": 15,
+      "name": "18+",
+      "bpm": 122,
+      "key": "A Minor",
+      "style": "Experimental"
+    },
+    {
+      "number": 16,
+      "name": "SOLTI",
+      "bpm": 100,
+      "key": "A Minor",
+      "style": null
+    },
+    {
+      "number": 17,
+      "name": "OLD SOUL",
+      "bpm": 90,
+      "key": "C Major",
+      "style": "Soulful Boom Bap"
+    },
+    {
+      "number": 18,
+      "name": "ROCKET",
+      "bpm": 142,
+      "key": "D# Minor",
+      "style": null
+    },
+    {
+      "number": 19,
+      "name": "DAMII",
+      "bpm": 155,
+      "key": "C# Major",
+      "style": null
+    },
+    {
+      "number": 20,
+      "name": "PROUD",
+      "bpm": 72,
+      "key": "C Minor",
+      "style": null
+    },
+    {
+      "number": 21,
+      "name": "SILENT",
+      "bpm": 76,
+      "key": "D# Minor",
+      "style": null
+    },
+    {
+      "number": 22,
+      "name": "SORRY",
+      "bpm": 72,
+      "key": "C# Major",
+      "style": null
+    },
+    {
+      "number": 23,
+      "name": "REVERT",
+      "bpm": 147,
+      "key": "D Major",
+      "style": null
+    },
+    {
+      "number": 24,
+      "name": "GOD",
+      "bpm": 151,
+      "key": "C# Minor",
+      "style": null
+    },
+    {
+      "number": 25,
+      "name": "LIFE",
+      "bpm": 146,
+      "key": "F# Minor",
+      "style": "Trap"
+    },
+    {
+      "number": 26,
+      "name": "SPEED",
+      "bpm": 142,
+      "key": "B Minor",
+      "style": "Hip Hop"
+    }
+  ]
+}
